@@ -1,0 +1,61 @@
+/* Estilos globales */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    margin: 0;
+    padding: 0;
+    color: #000000;
+}
+
+/* Estilos para el encabezado */
+header {
+    background-color: #00b3b9;
+    color: rgb(0, 0, 0);
+    padding: 20px;
+    text-align: center;
+}
+
+/* Estilos para la navegación */
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    background-color: #8d8d8d;
+    overflow: hidden;
+}
+
+nav ul li {
+    float: left;
+}
+
+nav ul li a {
+    display: block;
+    color: rgb(0, 0, 0);
+    text-align: center;
+    padding: 14px 20px;
+    text-decoration: none;
+}
+
+nav ul li a:hover {
+    background-color: #b1b1b1;
+}
+
+/* Estilos para el contenido principal */
+section {
+    padding: 20px;
+}
+
+section h2 {
+    color: #000000;
+}
+
+/* Estilos para el pie de página */
+footer {
+    background-color: #00b3b9;
+    color: rgb(255, 255, 255);
+    text-align: center;
+    padding: 10px;
+        position: fixed;
+        width: 100%;
+        bottom: 0;
+    }
